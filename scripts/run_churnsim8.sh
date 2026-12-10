@@ -38,7 +38,7 @@ cd $HOME/$CHURN_ROOT/fight-churn/fightchurn/
 /Users/carl/.pyenv/versions/3.9.18/envs/churn/bin/python run_churn_listing.py --schema $SCHEMA --chap 2 --listing 6 7
 
 # standard metric names
-/Users/carl/.pyenv/versions/3.9.18/envs/churn/bin/python run_churn_listing.py --schema $SCHEMA --chap 3 --listing 4 --version 1 2 3 4 5 6 7 8 9 10
+/Users/carl/.pyenv/versions/3.9.18/envs/churn/bin/python run_churn_listing.py --schema $SCHEMA --chap 3 --listing 4 --version 1 2 3 4 5 6 7 8 9 10 11
 
 # Account tenure metric
 /Users/carl/.pyenv/versions/3.9.18/envs/churn/bin/python run_churn_listing.py --schema $SCHEMA --chap 3 --listing 13
@@ -46,11 +46,21 @@ cd $HOME/$CHURN_ROOT/fight-churn/fightchurn/
 # MRR metric
 /Users/carl/.pyenv/versions/3.9.18/envs/churn/bin/python run_churn_listing.py --schema $SCHEMA --chap 3 --listing 17
 
+# Users Purchased Metric
+/Users/carl/.pyenv/versions/3.9.18/envs/churn/bin/python run_churn_listing.py --schema $SCHEMA --chap 3 --listing 19
+
+# Users Purchased Metric
+/Users/carl/.pyenv/versions/3.9.18/envs/churn/bin/python run_churn_listing.py --schema $SCHEMA --chap 7 --listing 19
+
+# Active Users
+/Users/carl/.pyenv/versions/3.9.18/envs/churn/bin/python run_churn_listing.py --schema $SCHEMA --chap 7 --listing 19
+
 # standard metric
 /Users/carl/.pyenv/versions/3.9.18/envs/churn/bin/python run_churn_listing.py --schema $SCHEMA --chap 3 --listing 3 --version 1 2 3 4 5 6 7 8 --n_parallel 8
 
 # Ratios
-/Users/carl/.pyenv/versions/3.9.18/envs/churn/bin/python run_churn_listing.py --schema $SCHEMA --chap 7 --listing 1 --version 1 2 --insert
+/Users/carl/.pyenv/versions/3.9.18/envs/churn/bin/python run_churn_listing.py --schema $SCHEMA --chap 7 --listing 1 --version 1 2 3 --insert
+
 
 # Calculate active periods and observation dates
 /Users/carl/.pyenv/versions/3.9.18/envs/churn/bin/python run_churn_listing.py --schema $SCHEMA --chap 4 --listing 1 2 4

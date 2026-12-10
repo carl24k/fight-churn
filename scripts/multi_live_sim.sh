@@ -3,7 +3,7 @@
 # Set which config to run
 CONF=socialnet7
 # Set the number of repetitions
-NUM_REPEATS=7
+NUM_REPEATS=1
 
 CHURN_ROOT="Documents/churn"
 CHURN_OUT_DIR="s3://gold-churn"

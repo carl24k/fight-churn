@@ -146,6 +146,10 @@
             "v10": {
                 "%new_metric_name": "mrr",
                 "%new_metric_id": 9
+            },
+            "v11": {
+                "%new_metric_name": "users_purchased",
+                "%new_metric_id": 23
             }
         },
         "list6": {
@@ -315,6 +319,14 @@
         "list16": {
             "name": "billing_period",
             "params": {}
+        },
+        "list19": {
+            "name": "unit_quantity_insert",
+            "params": {
+                "mode": "run",
+                "%unit": "users",
+                "%new_metric_id": 23
+            }
         }
     },
     "chap4": {
@@ -608,6 +620,12 @@
                     "%den_metric": "mrr",
                     "%new_metric_id": 22,
                     "%new_metric_name": "likes_per_dollar"
+                },
+                "v3": {
+                    "%new_metric_name": "user_utilization",
+                    "%num_metric": "active_users",
+                    "%den_metric": "users_purchased",
+                    "%new_metric_id": 25
                 }
             }
         },
@@ -708,6 +726,18 @@
                     "%new_metric_id": 34
                 },
                 "v1": {}
+            }
+        },
+        "list9": {
+            "name": "count_active_users",
+            "params": {
+                "%obs_period": 28
+            },
+            "insert" : {
+                "params": {
+                    "%obs_period": 28,
+                    "%new_metric_id": 24
+                }
             }
         }
     },
