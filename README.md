@@ -5,11 +5,13 @@
 
 <a name="top"/>
 
-## **1. _What's New_ : Support for Python 3.9-3.12! (April 2025)**
+## **1. _What's New_ : Support for Python 3.11-3.14! (December 2026)**
 
-Fighting Churn With Data just got added support for Python 3.10, 3.11 and 3.12! This is in addition to the original supported python, 3.9.
+Fighting Churn With Data now supports Python 3.11, 3.12, 3.13 and 3.14.
 
-Python 3.13 is still not supported due to shap, which doesn't have precompiled wheels for Python 3.13 yet.
+Python 3.9 and 3.10 are no longer supported: the security updates to the package dependencies (Pillow, filelock, urllib3 and others) require Python 3.11 or later.
+
+If you saved an XGBoost model with an older version of the package (listing 9.6), re-run listing 9.6 to regenerate it before running listings 9.7 and 9.8.
 
 Note: If you try to updgrade packages, you will need to run pip with `--force-reinstall` or you may get errors about numpy not being compiled with the current version.
 
