@@ -45,7 +45,7 @@ Wait for the VM to be ready. Once the green check appears under **status**, clic
    ![](./readme_files/advanced-data-generation/image10.png)
 
 
-Create and run a shell script to install Python 3.9, dependencies, and the `fightchurn` package. Follow the commands:
+Create and run a shell script to install Python 3.11, dependencies, and the `fightchurn` package. Follow the commands:
 
 ```bash
 nano setup_churn_vm.sh
@@ -66,17 +66,17 @@ libncurses5-dev libncursesw5-dev libreadline-dev libsqlite3-dev \
 libgdbm-dev libdb5.3-dev libbz2-dev libexpat1-dev liblzma-dev tk-dev \
 uuid-dev libffi-dev postgresql-client
 
-# Install Python 3.9
-wget https://www.python.org/ftp/python/3.9.18/Python-3.9.18.tgz
-tar xvf Python-3.9.18.tgz
-cd Python-3.9.18
+# Install Python 3.11
+wget https://www.python.org/ftp/python/3.11.18/Python-3.11.18.tgz
+tar xvf Python-3.11.18.tgz
+cd Python-3.11.18
 ./configure --enable-optimizations
 make -j$(nproc)
 sudo make altinstall
 cd ..
 
 # Set up virtual environment
-python3.9 -m venv venv
+python3.11 -m venv venv
 source venv/bin/activate
 
 # Install fightchurn
@@ -86,7 +86,7 @@ pip install fightchurn
 # Create output directory
 mkdir churn_output
 
-echo "✅ Python 3.9 + fightchurn environment ready!"
+echo "✅ Python 3.11 + fightchurn environment ready!"
 ```
 
 Save with `Ctrl+O`, Enter, and exit with `Ctrl+X`. Then run:
